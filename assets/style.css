@@ -217,3 +217,9 @@ section{padding:78px 0}.construction{font-size:.58rem;letter-spacing:.1em}.brand
 .fr{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
 .sc img{height:30px;width:auto;opacity:.85;transition:opacity .2s}.sc:hover img{opacity:1}
 @media(max-width:700px){.fr{align-items:flex-start}}
+.novidade{grid-column:1/-1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:rgba(143,211,182,.14);border:1px solid rgba(143,211,182,.45);padding:12px 18px;color:#eaf4ef;margin-bottom:6px;transition:background .25s}
+.novidade:hover{background:rgba(143,211,182,.24)}
+.novidade .tagn{background:var(--amber);color:#0c332f;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;padding:5px 10px;flex:none}
+.novidade .tx{font-size:.95rem;flex:1;min-width:220px}.novidade .tx b{color:#fff;font-weight:600}
+.novidade .go{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);font-weight:700;flex:none}
+.btn.ghost.dk{color:var(--pine);border-color:var(--pine)}
