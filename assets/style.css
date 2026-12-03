@@ -154,7 +154,7 @@ section{padding:78px 0}.construction{font-size:.58rem;letter-spacing:.1em}.brand
 .coop .ico{width:40px;height:40px;margin-bottom:14px}
 .brand small{white-space:nowrap;max-width:none}
 .menu{gap:18px}
-@media(min-width:901px) and (max-width:1240px){.brand small{display:none !important}}
+@media(min-width:901px) and (max-width:1760px){.brand small{display:none !important}}
 
 .strip{background:#0a2b27;color:#b3d0c5;font-size:.72rem;letter-spacing:.08em}
 .strip .wrap{display:flex;justify-content:flex-end;gap:26px;padding:6px 0}
@@ -187,7 +187,7 @@ section{padding:78px 0}.construction{font-size:.58rem;letter-spacing:.1em}.brand
 
 .menu{gap:14px !important}.menu a{font-size:.66rem !important;letter-spacing:.09em !important}
 .navcta{white-space:nowrap;margin-left:6px}
-@media(min-width:901px) and (max-width:1320px){.brand small{display:none !important}}
+@media(min-width:901px) and (max-width:1760px){.brand small{display:none !important}}
 .dir{margin-top:28px}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr !important}.scene{max-width:480px}}
 
